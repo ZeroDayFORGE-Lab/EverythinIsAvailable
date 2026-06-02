@@ -1,0 +1,161 @@
+
+site_name: EverythinIsAvailable
+site_description: Ultimate security research reference for AI, application, cloud, and offensive/defensive security.
+site_author: EverythinIsAvailable Community
+repo_name: EverythinIsAvailable/EverythinIsAvailable
+repo_url: https://github.com/EverythinIsAvailable/EverythinIsAvailable
+
+nav:
+  - Home: README.md
+  - AI Security:
+      - Overview: AI-Security/README.md
+      - Methodology: AI-Security/Methodology.md
+      - Cheatsheet: AI-Security/Cheatsheet.md
+      - Tools: AI-Security/Tools.md
+      - References: AI-Security/References.md
+      - Labs: AI-Security/Labs.md
+      - Practice: AI-Security/Practice.md
+  - Web Security:
+      - Overview: Web-Security/README.md
+      - Methodology: Web-Security/Methodology.md
+      - Cheatsheet: Web-Security/Cheatsheet.md
+      - Tools: Web-Security/Tools.md
+      - References: Web-Security/References.md
+      - Labs: Web-Security/Labs.md
+      - Practice: Web-Security/Practice.md
+  - API Security:
+      - Overview: API-Security/README.md
+      - Methodology: API-Security/Methodology.md
+      - Cheatsheet: API-Security/Cheatsheet.md
+      - Tools: API-Security/Tools.md
+      - References: API-Security/References.md
+      - Labs: API-Security/Labs.md
+      - Practice: API-Security/Practice.md
+  - Cloud Security:
+      - Overview: Cloud-Security/README.md
+      - Methodology: Cloud-Security/Methodology.md
+      - Cheatsheet: Cloud-Security/Cheatsheet.md
+      - Tools: Cloud-Security/Tools.md
+      - References: Cloud-Security/References.md
+      - Labs: Cloud-Security/Labs.md
+      - Practice: Cloud-Security/Practice.md
+  - Active Directory:
+      - Overview: Active-Directory/README.md
+      - Methodology: Active-Directory/Methodology.md
+      - Cheatsheet: Active-Directory/Cheatsheet.md
+      - Tools: Active-Directory/Tools.md
+      - References: Active-Directory/References.md
+      - Labs: Active-Directory/Labs.md
+      - Practice: Active-Directory/Practice.md
+  - Bug Bounty:
+      - Overview: Bug-Bounty/README.md
+      - Methodology: Bug-Bounty/Methodology.md
+      - Cheatsheet: Bug-Bounty/Cheatsheet.md
+      - Tools: Bug-Bounty/Tools.md
+      - References: Bug-Bounty/References.md
+      - Labs: Bug-Bounty/Labs.md
+      - Practice: Bug-Bounty/Practice.md
+  - OSINT:
+      - Overview: OSINT/README.md
+      - Methodology: OSINT/Methodology.md
+      - Cheatsheet: OSINT/Cheatsheet.md
+      - Tools: OSINT/Tools.md
+      - References: OSINT/References.md
+      - Labs: OSINT/Labs.md
+      - Practice: OSINT/Practice.md
+  - Development Security:
+      - Overview: Development-Security/README.md
+      - Methodology: Development-Security/Methodology.md
+      - Cheatsheet: Development-Security/Cheatsheet.md
+      - Tools: Development-Security/Tools.md
+      - References: Development-Security/References.md
+      - Labs: Development-Security/Labs.md
+      - Practice: Development-Security/Practice.md
+  - Malware Analysis:
+      - Overview: Malware-Analysis/README.md
+      - Methodology: Malware-Analysis/Methodology.md
+      - Cheatsheet: Malware-Analysis/Cheatsheet.md
+      - Tools: Malware-Analysis/Tools.md
+      - References: Malware-Analysis/References.md
+      - Labs: Malware-Analysis/Labs.md
+      - Practice: Malware-Analysis/Practice.md
+  - Reverse Engineering:
+      - Overview: Reverse-Engineering/README.md
+      - Methodology: Reverse-Engineering/Methodology.md
+      - Cheatsheet: Reverse-Engineering/Cheatsheet.md
+      - Tools: Reverse-Engineering/Tools.md
+      - References: Reverse-Engineering/References.md
+      - Labs: Reverse-Engineering/Labs.md
+      - Practice: Reverse-Engineering/Practice.md
+  - Digital Forensics:
+      - Overview: Digital-Forensics/README.md
+      - Methodology: Digital-Forensics/Methodology.md
+      - Cheatsheet: Digital-Forensics/Cheatsheet.md
+      - Tools: Digital-Forensics/Tools.md
+      - References: Digital-Forensics/References.md
+      - Labs: Digital-Forensics/Labs.md
+      - Practice: Digital-Forensics/Practice.md
+  - Threat Hunting:
+      - Overview: Threat-Hunting/README.md
+      - Methodology: Threat-Hunting/Methodology.md
+      - Cheatsheet: Threat-Hunting/Cheatsheet.md
+      - Tools: Threat-Hunting/Tools.md
+      - References: Threat-Hunting/References.md
+      - Labs: Threat-Hunting/Labs.md
+      - Practice: Threat-Hunting/Practice.md
+  - Detection Engineering:
+      - Overview: Detection-Engineering/README.md
+      - Methodology: Detection-Engineering/Methodology.md
+      - Cheatsheet: Detection-Engineering/Cheatsheet.md
+      - Tools: Detection-Engineering/Tools.md
+      - References: Detection-Engineering/References.md
+      - Labs: Detection-Engineering/Labs.md
+      - Practice: Detection-Engineering/Practice.md
+  - Incident Response:
+      - Overview: Incident-Response/README.md
+      - Methodology: Incident-Response/Methodology.md
+      - Cheatsheet: Incident-Response/Cheatsheet.md
+      - Tools: Incident-Response/Tools.md
+      - References: Incident-Response/References.md
+      - Labs: Incident-Response/Labs.md
+      - Practice: Incident-Response/Practice.md
+
+plugins:
+  - search
+  - mkdocs-git-revision-date-localized-plugin
+  - mkdocs-awesome-pages-plugin
+extra:
+  version: 1.0.0
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/EverythinIsAvailable/EverythinIsAvailable
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/EverythinIsAvailable
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.tasklist
+  - pymdownx.details
+  - pymdownx.emoji
+
+extra_css:
+  - css/main.css
+
+extra_javascript:
+  - js/main.js
+
+site_url: https://everythin-is-available.github.io
+docs_dir: .
+exclude:
+  - .git
+  - .github
+  - node_modules
+  - scripts
+  - vendor
+  - README.md
+  - promote.txt

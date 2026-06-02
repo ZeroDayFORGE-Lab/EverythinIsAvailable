@@ -1,0 +1,301 @@
+Act as a senior security researcher, technical writer, documentation architect, DevOps engineer, and open-source maintainer.
+
+Design a world-class GitHub repository inspired by PayloadsAllTheThings, HackTricks, PortSwigger Academy, Awesome Lists, and modern AI security research repositories.
+
+The repository must be production-grade, community-driven, scalable, and suitable for thousands of contributors.
+
+Goal:
+Create the ultimate knowledge base for:
+
+- AI Security
+- LLM Security
+- Prompt Injection
+- AI Red Teaming
+- Web Application Security
+- API Security
+- Bug Bounty
+- Cloud Security
+- Active Directory
+- Mobile Security
+- Malware Analysis
+- Reverse Engineering
+- OSINT
+- Digital Forensics
+- DevSecOps
+- Secure Coding
+- Backend Development Security
+- Network Security
+- Exploit Development
+- Threat Hunting
+- Detection Engineering
+- Incident Response
+
+Requirements:
+
+1. Generate a complete repository architecture.
+
+Include:
+
+- Root folders
+- Subfolders
+- Nested folders
+- Naming conventions
+- File structure
+- Documentation hierarchy
+- Assets structure
+- Templates
+- Community folders
+
+2. Design a scalable documentation system.
+
+For every category generate:
+
+- README.md
+- Methodology.md
+- Cheatsheet.md
+- Tools.md
+- References.md
+- Labs.md
+- Practice.md
+
+3. Include a dedicated AI Security section.
+
+Create detailed structures for:
+
+AI-Security/
+├── Prompt-Injection/
+├── Jailbreaks/
+├── System-Prompt-Leaks/
+├── RAG-Attacks/
+├── Agent-Attacks/
+├── MCP-Security/
+├── Tool-Poisoning/
+├── Data-Poisoning/
+├── Model-Poisoning/
+├── Training-Attacks/
+├── Supply-Chain/
+├── AI-Malware/
+├── AI-Phishing/
+├── Deepfakes/
+├── AI-Detection/
+├── LLM-Evaluation/
+├── AI-Red-Team/
+├── AI-Blue-Team/
+├── AI-Governance/
+├── AI-Threat-Modeling/
+└── AI-Labs/
+
+4. Include a Web Security section.
+
+Create folders for:
+
+- XSS
+- SQLi
+- SSTI
+- SSRF
+- CSRF
+- XXE
+- IDOR
+- Race Conditions
+- OAuth
+- JWT
+- GraphQL
+- WebSockets
+- CSP
+- CORS
+- Request Smuggling
+- Deserialization
+- File Upload
+- Authentication
+- Authorization
+- Business Logic
+
+Each must contain:
+
+- Methodology
+- Payloads
+- Bypasses
+- Detection
+- Prevention
+- Labs
+- Writeups
+
+5. Include API Security.
+
+Structure based on:
+
+OWASP API Top 10
+
+Add:
+
+- REST
+- GraphQL
+- SOAP
+- gRPC
+- Webhooks
+
+6. Include Cloud Security.
+
+Create structures for:
+
+- AWS
+- Azure
+- GCP
+- Kubernetes
+- Docker
+- Terraform
+- CI/CD
+- Serverless
+- IAM
+- Container Escapes
+
+7. Include Active Directory.
+
+Create:
+
+- Enumeration
+- Kerberos
+- NTLM
+- Delegation
+- Lateral Movement
+- Persistence
+- Privilege Escalation
+- Detection
+- Defense
+
+8. Include Bug Bounty.
+
+Create:
+
+- Recon
+- Subdomain Enumeration
+- Content Discovery
+- JS Analysis
+- Automation
+- Reporting
+- Program Intelligence
+- Hunting Playbooks
+
+9. Include OSINT.
+
+Create:
+
+- Username
+- Email
+- Phone
+- Domain
+- Social Media
+- Corporate
+- Metadata
+- Geolocation
+- Image Intelligence
+
+10. Include Development Security.
+
+Create:
+
+- Node.js
+- Python
+- Java
+- Go
+- PHP
+- Rust
+- C#
+- Secure APIs
+- Authentication Patterns
+- OAuth
+- JWT
+
+11. Generate:
+
+- CONTRIBUTING.md
+- CODE_OF_CONDUCT.md
+- SECURITY.md
+- ISSUE_TEMPLATE.md
+- PULL_REQUEST_TEMPLATE.md
+
+12. Create MkDocs documentation architecture.
+
+Generate:
+
+mkdocs.yml
+
+Navigation
+
+Categories
+
+Search
+
+Versioning
+
+Tags
+
+Material Theme Configuration
+
+13. Create GitHub Actions.
+
+Include:
+
+- Markdown Lint
+- Link Validation
+- Docs Build
+- Security Scanning
+- Spell Check
+- Release Automation
+
+14. Create repository badges.
+
+Include:
+
+- Stars
+- Forks
+- Contributors
+- License
+- Docs Status
+
+15. Create templates.
+
+Generate templates for:
+
+- Vulnerability Page
+- Tool Page
+- Lab Page
+- Research Page
+- Writeup Page
+- CVE Page
+
+16. Create a complete tree view.
+
+Output the final repository structure as a massive expandable tree.
+
+17. Explain the purpose of every major folder.
+
+18. Recommend future scaling plans.
+
+Include:
+
+- AI Agents
+- MCP Servers
+- Offensive AI
+- Defensive AI
+- Autonomous Security Agents
+- AI Threat Intelligence
+
+19. Follow industry best practices used by:
+- PayloadsAllTheThings
+- HackTricks
+- OWASP
+- PortSwigger
+- Microsoft Security
+- Google Security
+- MITRE ATT&CK
+
+20. Output only:
+- Repository architecture
+- Folder tree
+- Documentation design
+- Automation design
+- Scaling roadmap
+
+Do not generate placeholder content.
+Generate a professional repository blueprint ready for implementation.
