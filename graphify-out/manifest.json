@@ -1,0 +1,1570 @@
+{
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/config.js": {
+    "mtime": 1780403585.9222274,
+    "hash": "5961ef1c2c1fab72ebe1f84f8715d21f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/script.js": {
+    "mtime": 1780403585.9244432,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/pages/apps.js": {
+    "mtime": 1780403585.924105,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/pages/login.js": {
+    "mtime": 1780403585.9244432,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/pages/home.js": {
+    "mtime": 1780403585.9244432,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/pages/admin.js": {
+    "mtime": 1780403585.924105,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/ISSUE_TEMPLATE.md": {
+    "mtime": 1780405520.4092414,
+    "hash": "d7e0e9c92a6b70ce16183d43cebb6d24"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AGENTS.md": {
+    "mtime": 1780813580.6943703,
+    "hash": "fe19f253dc4f68b65f92fb8ded1cb0a6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/mkdocs.yml": {
+    "mtime": 1780813567.6530836,
+    "hash": "468aaa00a77cdaae7b242129e6e7901c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/SECURITY.md": {
+    "mtime": 1780405520.4091547,
+    "hash": "718540a1959ef5278ea95eba1f88b5e9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/CONTRIBUTING.md": {
+    "mtime": 1780812874.0479693,
+    "hash": "9fb311a37845fc120df6d5d41567c14b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/PULL_REQUEST_TEMPLATE.md": {
+    "mtime": 1780405520.409325,
+    "hash": "4c8e2f1253af697a654f18bb16ce2cdb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/promote.txt": {
+    "mtime": 1780405361.8647213,
+    "hash": "1df28c865a639eac2c5ed2428b2eb1f9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/index.html": {
+    "mtime": 1780403585.924105,
+    "hash": "6050ca0f7821037b02448fe45bd0df00"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/CODE_OF_CONDUCT.md": {
+    "mtime": 1780405520.4090717,
+    "hash": "06a33690462072b99c244fa1edcd0f69"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/INSTRUCTIONS.md": {
+    "mtime": 1780813577.7111924,
+    "hash": "92c83ab1f1b27705e4fe70d1ed2e336c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/README.md": {
+    "mtime": 1780813570.7754347,
+    "hash": "6e55337aa1268d4afcc4c611e77f47bd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Labs.md": {
+    "mtime": 1780813508.5203834,
+    "hash": "40e3e51eec774e654f88d0471b6831bf"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Tools.md": {
+    "mtime": 1780813504.3698204,
+    "hash": "a2ad3677f3eb1ef47f39310ad643d6e4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Practice.md": {
+    "mtime": 1780813510.031571,
+    "hash": "2c801903662c78efab246e4744f3cf22"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Methodology.md": {
+    "mtime": 1780813500.031134,
+    "hash": "ce4df66d8b1aa2e98cea7db0ffa5c74e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Cheatsheet.md": {
+    "mtime": 1780813502.5324652,
+    "hash": "34bc774b5f2e545e72504c268280140a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/References.md": {
+    "mtime": 1780813506.105241,
+    "hash": "4c82544c035be95ca8a3ccc9a2dada8d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/README.md": {
+    "mtime": 1780813497.078334,
+    "hash": "ebdb8e553f4b0c3ee62c1e2bfe074055"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Shellcode/README.md": {
+    "mtime": 1780813519.0122235,
+    "hash": "a48bd7a8a147f42a634f0f1de639a1b2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Mitigations/README.md": {
+    "mtime": 1780813523.526189,
+    "hash": "dfe69a11bf0bce27ac0dfa6a95bcb1fa"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/ROP/README.md": {
+    "mtime": 1780813515.632275,
+    "hash": "b8f8c61586cb8272acc3c09e50828090"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Fuzzing/README.md": {
+    "mtime": 1780813514.0362995,
+    "hash": "e8978e1b5563129c8db7753d6141f57c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Exploit-Development/Memory-Corruption/README.md": {
+    "mtime": 1780813512.336244,
+    "hash": "6b4dd6d8c46d073e4adecc7ee7f9b7f1"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Labs.md": {
+    "mtime": 1780405520.4027565,
+    "hash": "87ba3381f649258034a924b04d4967b2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Tools.md": {
+    "mtime": 1780405520.4025898,
+    "hash": "1f2b90cb6f83bb67f57e49d007e59238"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Practice.md": {
+    "mtime": 1780405520.4028382,
+    "hash": "a1fe70535e6432e63f19443815d35820"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Methodology.md": {
+    "mtime": 1780405520.4024217,
+    "hash": "1097c23bcf62621905f2a09a102eeefc"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Cheatsheet.md": {
+    "mtime": 1780405520.4025059,
+    "hash": "10b4fdc62abc0fc5ac0cfed68476f354"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/References.md": {
+    "mtime": 1780405520.4026732,
+    "hash": "c914141154a568cb1379210eb79ef275"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/README.md": {
+    "mtime": 1780405520.402338,
+    "hash": "2025e59f5409688a68aaf8f55bbd373c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Python/README.md": {
+    "mtime": 1780405520.4030905,
+    "hash": "3dfdeaddf4acfb883ed0d6096f723fc5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Authentication-Patterns/README.md": {
+    "mtime": 1780405520.4039938,
+    "hash": "42decb28f44fe2fbfcfd13e378d086f7"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/PHP/README.md": {
+    "mtime": 1780405520.4034703,
+    "hash": "b7ef6f32d875ffc8372fe77c9f78ee57"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Go/README.md": {
+    "mtime": 1780405520.4033425,
+    "hash": "8d1283a17b2bab779782cc2099e796c5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/JWT/README.md": {
+    "mtime": 1780405520.4042573,
+    "hash": "594d790addc4d09da6c6f0ef1201a8c9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Secure-APIs/README.md": {
+    "mtime": 1780405520.4038465,
+    "hash": "28198579d819414c3666d6e65e263bc2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Java/README.md": {
+    "mtime": 1780405520.4032173,
+    "hash": "ee439fdcdf8e9254a0e250731b9a79a9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Rust/README.md": {
+    "mtime": 1780405520.403596,
+    "hash": "1e6cd27ecff461e6d92cda9a06300e75"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/Node.js/README.md": {
+    "mtime": 1780405520.402963,
+    "hash": "6dea9dd6ca5d1191c28dde1b8ac3ea6c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/OAuth/README.md": {
+    "mtime": 1780405520.4041176,
+    "hash": "9c2670613ca7acfc2da91c2239566ca9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Development-Security/C#/README.md": {
+    "mtime": 1780405520.4037204,
+    "hash": "61563b6de7b84b0154112fe7b55a3ce9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/templates/tool-page.md": {
+    "mtime": 1780405520.4105482,
+    "hash": "d1ed5c24db7511c3ad0a791e0072df1f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/templates/lab-page.md": {
+    "mtime": 1780405520.4106565,
+    "hash": "d0269e351d79220cda41310e2aa9938b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/templates/writeup-page.md": {
+    "mtime": 1780405520.410861,
+    "hash": "c4d5a09b63b5b63eb74b190059bcc0d5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/templates/research-page.md": {
+    "mtime": 1780405520.4107726,
+    "hash": "71aaa1e2ab2fec3d7e147042af773b9d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/templates/vulnerability-page.md": {
+    "mtime": 1780405520.4104636,
+    "hash": "8143680142c96fa40e699a258afbd853"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/templates/CVE-page.md": {
+    "mtime": 1780405520.410958,
+    "hash": "5fa593c13161fd22d3afe5da851bd965"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/Labs.md": {
+    "mtime": 1780405520.393442,
+    "hash": "c9bfaf90c40b06df16c0c81fc51c8f6b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/Tools.md": {
+    "mtime": 1780405520.3932412,
+    "hash": "10125ffa087bb7211351a3801f07f1ae"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/Practice.md": {
+    "mtime": 1780405520.3935306,
+    "hash": "5d855bae1be9dcde44e5f6b67296813f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/Methodology.md": {
+    "mtime": 1780405520.39307,
+    "hash": "98cef5c83c6b6fac206e000c0181621a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/Cheatsheet.md": {
+    "mtime": 1780405520.3931572,
+    "hash": "5704d6c27e1764c2dc005c8beca2b49e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/References.md": {
+    "mtime": 1780405520.3933575,
+    "hash": "647f0abdbaf416063699ab82157b9a01"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/README.md": {
+    "mtime": 1780405520.3928418,
+    "hash": "e1b188f4680e3abc818c1ffc3d2ff3d8"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/gRPC/README.md": {
+    "mtime": 1780405520.3942146,
+    "hash": "97aeb5ca27a2f20c03429009bea63368"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/Webhooks/README.md": {
+    "mtime": 1780405520.394347,
+    "hash": "c13162038a46d7b5a24bcde101758985"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/OWASP-API-Top-10/README.md": {
+    "mtime": 1780405520.3936868,
+    "hash": "8da5f0b301300e7863ecce71824b7e4b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/SOAP/README.md": {
+    "mtime": 1780405520.394084,
+    "hash": "bdc56a20c0583fd9c2994343ae00499c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/GraphQL/README.md": {
+    "mtime": 1780405520.3939538,
+    "hash": "1c30d111c37878f6c058d1e46cefaef4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/API-Security/REST/README.md": {
+    "mtime": 1780405520.3938208,
+    "hash": "cedb7459fcd40623aca7cc02ced1613f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Threat-Hunting/Labs.md": {
+    "mtime": 1780405520.4071107,
+    "hash": "37d39bfdb63ab59609dc7d33b6288bc6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Threat-Hunting/Tools.md": {
+    "mtime": 1780405520.406873,
+    "hash": "42923710b142798f98a33ea34ba2a349"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Threat-Hunting/Practice.md": {
+    "mtime": 1780405520.4072218,
+    "hash": "160afa857eb5bcb958817b045d88f85c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Threat-Hunting/Methodology.md": {
+    "mtime": 1780405520.406682,
+    "hash": "641d341a2434286d87564af32fd334d4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Threat-Hunting/Cheatsheet.md": {
+    "mtime": 1780405520.406781,
+    "hash": "7c8c5c401901e49b92de74524f7f2af5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Threat-Hunting/References.md": {
+    "mtime": 1780405520.4069748,
+    "hash": "748f9180d44f14058a53208ff2c0fb44"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Threat-Hunting/README.md": {
+    "mtime": 1780405520.406581,
+    "hash": "d37a7d7eb7ef17e845b2ef982d1486e9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Labs.md": {
+    "mtime": 1780405520.4009764,
+    "hash": "0f848e6dab06ade40dea0f2cb9390c98"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Tools.md": {
+    "mtime": 1780405520.400811,
+    "hash": "ac37d9825e2a745eabb2f18a29528281"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Practice.md": {
+    "mtime": 1780405520.40106,
+    "hash": "bc83d0020598314e08679de2d55d4554"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Methodology.md": {
+    "mtime": 1780405520.4006433,
+    "hash": "aa43770437e772b30302d36739f3ab50"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Cheatsheet.md": {
+    "mtime": 1780405520.4007263,
+    "hash": "c249477912666a1d7331c5315e95ad9d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/References.md": {
+    "mtime": 1780405520.4008934,
+    "hash": "243012b2a9a7597c4797e14a5461b258"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/README.md": {
+    "mtime": 1780405520.40056,
+    "hash": "ff1984259c0637ec859f0dba5e1711ae"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Domain/README.md": {
+    "mtime": 1780405520.4015718,
+    "hash": "b7a310edfd99e3bd635e492eb797aaab"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Username/README.md": {
+    "mtime": 1780405520.4011884,
+    "hash": "bc0ad4d3807d7fb51547f9ef2fb3f0af"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Corporate/README.md": {
+    "mtime": 1780405520.4018238,
+    "hash": "a232931a0d28fd26c3b26015dddb75c1"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Phone/README.md": {
+    "mtime": 1780405520.4014454,
+    "hash": "6bc86456d92f2c277c8602616b45daeb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Metadata/README.md": {
+    "mtime": 1780405520.4019501,
+    "hash": "e8212fab5046cce9523b6a4480ea2ebd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Social-Media/README.md": {
+    "mtime": 1780405520.4016974,
+    "hash": "0e294ef2f629fb0da84fe18d08950061"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Image-Intelligence/README.md": {
+    "mtime": 1780405520.4022048,
+    "hash": "d027fcc7a310ad505d961786186129a7"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Geolocation/README.md": {
+    "mtime": 1780405520.4020784,
+    "hash": "44f51199ba0cba413ecfb3d849ff4736"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/OSINT/Email/README.md": {
+    "mtime": 1780405520.4013186,
+    "hash": "729deabce828c51db5074f2c77bbfb9f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Labs.md": {
+    "mtime": 1780405520.3993015,
+    "hash": "af552df777d3ee6efda6c211bad08dfd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Tools.md": {
+    "mtime": 1780405520.3991323,
+    "hash": "02d3a2f66c031b29bb5585437b94f71f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Practice.md": {
+    "mtime": 1780405520.3993847,
+    "hash": "f3da2a6759713ddd40226614d891ba19"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Methodology.md": {
+    "mtime": 1780405520.398963,
+    "hash": "cb18c10eab2c32d0af77a519ec689d2b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Cheatsheet.md": {
+    "mtime": 1780405520.3990476,
+    "hash": "f76c4d836d3c43c214fe8514cd7696c0"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/References.md": {
+    "mtime": 1780405520.399216,
+    "hash": "62440b87070d610969e9fb70a3294867"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/README.md": {
+    "mtime": 1780405520.3988688,
+    "hash": "26b8657e588fed75c136482ca47bfc07"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Hunting-Playbooks/README.md": {
+    "mtime": 1780405520.400429,
+    "hash": "20640560f836e272b7e814d238f535f3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Subdomain-Enumeration/README.md": {
+    "mtime": 1780405520.3996427,
+    "hash": "bdedb0056f8b8c19b31bc14d4ebb46eb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Content-Discovery/README.md": {
+    "mtime": 1780405520.3997684,
+    "hash": "0a864a4784140f1f426ec20e71c4cfec"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Reporting/README.md": {
+    "mtime": 1780405520.4001765,
+    "hash": "03623ced5984b9c81e594dd5dd5259d0"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Recon/README.md": {
+    "mtime": 1780405520.3995144,
+    "hash": "df6445a278fd14cbc9ae5b5e7abbab1a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/JS-Analysis/README.md": {
+    "mtime": 1780405520.3998952,
+    "hash": "a627c685e4b119b4dd55654ecad675ec"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Program-Intelligence/README.md": {
+    "mtime": 1780405520.400303,
+    "hash": "378b495f24f6b32543b8b30436d0ee19"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Bug-Bounty/Automation/README.md": {
+    "mtime": 1780405520.4000416,
+    "hash": "75d66cadf787bdd3cf6aed873260778e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/Labs.md": {
+    "mtime": 1780813447.5413127,
+    "hash": "9fd919a9b0fb4066cc944acdca21ef73"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/Tools.md": {
+    "mtime": 1780813443.504948,
+    "hash": "d94c737cc15e81c681090a84312032f8"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/Practice.md": {
+    "mtime": 1780813478.085134,
+    "hash": "6256a2f0053127763912fbb7eb97c100"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/Methodology.md": {
+    "mtime": 1780813438.5712945,
+    "hash": "403dd8ce7ffe8d3f81e0e8a04944f5ff"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/Cheatsheet.md": {
+    "mtime": 1780813441.3045602,
+    "hash": "5315ee122c5c2a8af0bf594b574fcba7"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/References.md": {
+    "mtime": 1780813444.8186789,
+    "hash": "e012db7ca01afdbec9effc8f5dab9e5b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/README.md": {
+    "mtime": 1780813433.5135264,
+    "hash": "09553aeb17b4626d72708f69a7ba7f84"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/SCA/README.md": {
+    "mtime": 1780813483.3186038,
+    "hash": "8f72d26e9c6f2b05bed24a49e6ed9dd3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/Supply-Chain/README.md": {
+    "mtime": 1780813488.3312142,
+    "hash": "2132839312bfc8edd204527058c76b5f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/DAST/README.md": {
+    "mtime": 1780813481.8095336,
+    "hash": "ce3eaf77e8bd27c4bfdd0fe9235987f2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/Secrets-Scanning/README.md": {
+    "mtime": 1780813485.122415,
+    "hash": "6ef92e2a21bc0317537f88f2678b3e96"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/CI-CD-Hardening/README.md": {
+    "mtime": 1780813486.8849387,
+    "hash": "c9529db87b78bc8031a1b9ffa81384b7"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/DevSecOps/SAST/README.md": {
+    "mtime": 1780813480.1158078,
+    "hash": "af5d3378104ba8cf0aaf81f7a5863e09"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Reverse-Engineering/Labs.md": {
+    "mtime": 1780405520.4055226,
+    "hash": "128f5df3c13293e6c22f89283ce828df"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Reverse-Engineering/Tools.md": {
+    "mtime": 1780405520.405338,
+    "hash": "b0f365e1f6092f270e394dbff532a8c8"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Reverse-Engineering/Practice.md": {
+    "mtime": 1780405520.405612,
+    "hash": "d9dc12dba8b8b7ae0d31c077fc9c80b6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Reverse-Engineering/Methodology.md": {
+    "mtime": 1780405520.40514,
+    "hash": "226f9c7184d4153ad423f4f8c5373d30"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Reverse-Engineering/Cheatsheet.md": {
+    "mtime": 1780405520.4052284,
+    "hash": "d527fa958929f84e466443ad864406a6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Reverse-Engineering/References.md": {
+    "mtime": 1780405520.4054327,
+    "hash": "e4956d74050cff73bcc6bc0d6bd4a663"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Reverse-Engineering/README.md": {
+    "mtime": 1780405520.4050496,
+    "hash": "fd25e1c0e5472ae396b1c0675562083b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Labs.md": {
+    "mtime": 1780405520.3974936,
+    "hash": "7ae44156c5c1745394a20c87f0f2495a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Tools.md": {
+    "mtime": 1780405520.3973238,
+    "hash": "dcff30d598d61764623f670d21c12acb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Practice.md": {
+    "mtime": 1780405520.3975785,
+    "hash": "b5d444617bb4461987b7cc4ddd48e04e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Methodology.md": {
+    "mtime": 1780405520.3971531,
+    "hash": "9820c20a79bed89043495eba4779ad91"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Cheatsheet.md": {
+    "mtime": 1780405520.3972402,
+    "hash": "0a8599972fbd835163ed9af5e7cf1877"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/References.md": {
+    "mtime": 1780405520.3974087,
+    "hash": "7cfb3f458b63ace728fe2a5c0ba9c99a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/README.md": {
+    "mtime": 1780405520.397063,
+    "hash": "445dc99e73432ab5c32e3717d2e2457f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Delegation/README.md": {
+    "mtime": 1780405520.398103,
+    "hash": "1b32efe4a364c3fdc1716c49feb86efd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/NTLM/README.md": {
+    "mtime": 1780405520.3979776,
+    "hash": "123603db443e56f43bbf577867291fd4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Privilege-Escalation/README.md": {
+    "mtime": 1780405520.3984866,
+    "hash": "53a579d83bbe355fde753d0938d30688"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Detection/README.md": {
+    "mtime": 1780405520.3986106,
+    "hash": "8a0a3b7a1b633eef27153eb10a35afa3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Lateral-Movement/README.md": {
+    "mtime": 1780405520.3982325,
+    "hash": "22d7ccd5f2961e893311b4733fbfa3a2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Persistence/README.md": {
+    "mtime": 1780405520.398362,
+    "hash": "b808ceb8fed2185d987e935fa3c5d8f9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Kerberos/README.md": {
+    "mtime": 1780405520.397841,
+    "hash": "e43382c0c3bce25c975c7bc0ff72dc0a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Defense/README.md": {
+    "mtime": 1780405520.3987346,
+    "hash": "9365dfcf6234cb190446f5d37067d48a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Active-Directory/Enumeration/README.md": {
+    "mtime": 1780405520.3977098,
+    "hash": "d1a796c9d4d4ddaf11f77e4fe5fea3fe"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Incident-Response/Labs.md": {
+    "mtime": 1780405520.4085581,
+    "hash": "fdfe1a095fb3edf74d177d691e7a7532"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Incident-Response/Tools.md": {
+    "mtime": 1780405520.408389,
+    "hash": "d1a7848ec3174671493a7be9ed45ff14"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Incident-Response/Practice.md": {
+    "mtime": 1780405520.408646,
+    "hash": "e26d09841859bba4b73373daa81e0e10"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Incident-Response/Methodology.md": {
+    "mtime": 1780405520.4082205,
+    "hash": "42392f09472557153fa8131a962e6711"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Incident-Response/Cheatsheet.md": {
+    "mtime": 1780405520.4083076,
+    "hash": "17e1a23fb1405020d444050600c320e3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Incident-Response/References.md": {
+    "mtime": 1780405520.4084764,
+    "hash": "ace231a9bb213729deef37b93d9047b4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Incident-Response/README.md": {
+    "mtime": 1780405520.40814,
+    "hash": "6e3ff831da805e1ab944975929ba70a1"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Labs.md": {
+    "mtime": 1780405520.3751438,
+    "hash": "ffae30019fe40a27d5918c6342a491be"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Tools.md": {
+    "mtime": 1780405520.3748732,
+    "hash": "c3ba18c55db648d8499f848d311f67ec"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Practice.md": {
+    "mtime": 1780405520.3752387,
+    "hash": "074026f1c3da54ea320e7b4ab9b9eb21"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Methodology.md": {
+    "mtime": 1780405520.3740475,
+    "hash": "0d29fc880626152b0c9e1654fafb9e53"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Cheatsheet.md": {
+    "mtime": 1780405520.3741572,
+    "hash": "3b908cb80ca376583c76dd64fbae10a9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/References.md": {
+    "mtime": 1780405520.3750424,
+    "hash": "689e07e466634d2332f41e0e2aa96c50"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/README.md": {
+    "mtime": 1780405520.373873,
+    "hash": "62b87fc04f542a3f376463301d8acd06"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Threat-Modeling/README.md": {
+    "mtime": 1780405520.3783927,
+    "hash": "949757cffc3259417eb922ad6ca19cb7"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Data-Poisoning/README.md": {
+    "mtime": 1780405520.3767807,
+    "hash": "4a762159fbe02d40a364bf6dece0d116"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/RAG-Attacks/README.md": {
+    "mtime": 1780405520.3757968,
+    "hash": "90466f45e9d558d73164f2519afcfc36"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Training-Attacks/README.md": {
+    "mtime": 1780405520.377057,
+    "hash": "46449c36fa428dca54ae2318042c22cd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Deepfakes/README.md": {
+    "mtime": 1780405520.3775742,
+    "hash": "32e6832f2ae32f2dd1f3b23fcc7520f8"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Detection/README.md": {
+    "mtime": 1780405520.377737,
+    "hash": "049283c5a153504762efb039f1a3c3e1"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Red-Team/README.md": {
+    "mtime": 1780405520.3780015,
+    "hash": "4683c1bdc6354bd19b16c5ae15f63a10"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/System-Prompt-Leaks/README.md": {
+    "mtime": 1780405520.375658,
+    "hash": "ae6b0f84fb27a53b0f71eb4b9e4fe218"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Jailbreaks/README.md": {
+    "mtime": 1780405520.375514,
+    "hash": "f12545894c28340e2c4151f2784a3749"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Labs/README.md": {
+    "mtime": 1780405520.378525,
+    "hash": "01a822fe7578f53fd61db39ee105d06c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Supply-Chain/README.md": {
+    "mtime": 1780405520.377188,
+    "hash": "ff22496e559b983f6626e3ec5519d5a0"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Phishing/README.md": {
+    "mtime": 1780405520.3774476,
+    "hash": "0686cea443386dadb20ead7f8762114e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Tool-Poisoning/README.md": {
+    "mtime": 1780405520.3766432,
+    "hash": "b3b5bdc63637712b870cc3fe99583f31"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Model-Poisoning/README.md": {
+    "mtime": 1780405520.3769207,
+    "hash": "2b94c7c00e5955120cb23294e4de157c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Governance/README.md": {
+    "mtime": 1780405520.3782597,
+    "hash": "6b35146d689a4a8001e600d13177e78b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/Bypasses.md": {
+    "mtime": 1780813234.1160502,
+    "hash": "ebfda1a2d2cac8a675d533fa58296daf"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/Labs.md": {
+    "mtime": 1780813329.5806887,
+    "hash": "26df82cd436c8ed90adb65b915ce0d5a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/Methodology.md": {
+    "mtime": 1780813218.2654188,
+    "hash": "8f336ad11183faec2d713916c4b490e5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/Prevention.md": {
+    "mtime": 1780813321.3725011,
+    "hash": "e1e4213447ddc81c38f5830a8dc38215"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/Detection.md": {
+    "mtime": 1780813313.7236085,
+    "hash": "8518b86d999b176f7a91ddef39848905"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/Payloads.md": {
+    "mtime": 1780813227.2629333,
+    "hash": "9283d5f907f7b4342fa5062cd6daef85"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/References.md": {
+    "mtime": 1780813333.6950479,
+    "hash": "22a97641ed8ba8f505b468c9f3e6c322"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Prompt-Injection/README.md": {
+    "mtime": 1780813208.1779413,
+    "hash": "6b382c301a9400189add57ba6a665ca3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Blue-Team/README.md": {
+    "mtime": 1780405520.3781295,
+    "hash": "e99eb6287539d9295fe9a323f282baaa"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/Agent-Attacks/README.md": {
+    "mtime": 1780405520.3759387,
+    "hash": "40fe366bf519978cb2a917abf6420135"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/AI-Malware/README.md": {
+    "mtime": 1780405520.3773174,
+    "hash": "f02e01aa57271e512b3cedd57cc13aaf"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/MCP-Security/README.md": {
+    "mtime": 1780405520.3764954,
+    "hash": "b90b981d388b859cc768adc064821d67"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/AI-Security/LLM-Evaluation/README.md": {
+    "mtime": 1780405520.3778694,
+    "hash": "d819317a1575ff391ff8710889c61e38"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Detection-Engineering/Labs.md": {
+    "mtime": 1780405520.4078524,
+    "hash": "db9f23d064bea4e6d01d6bd31d1c8b9e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Detection-Engineering/Tools.md": {
+    "mtime": 1780405520.407671,
+    "hash": "4becd405636d055e18c07961843af8ca"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Detection-Engineering/Practice.md": {
+    "mtime": 1780405520.4079456,
+    "hash": "2d56f51f9c9b26ab48f738922ae46ba8"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Detection-Engineering/Methodology.md": {
+    "mtime": 1780405520.407484,
+    "hash": "420623ce93d50ea6ebb263722feeda02"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Detection-Engineering/Cheatsheet.md": {
+    "mtime": 1780405520.40758,
+    "hash": "3fcff201e5c22bbdb777b1090718a75e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Detection-Engineering/References.md": {
+    "mtime": 1780405520.4077609,
+    "hash": "d551ba4184c8d9eeb743704535548229"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Detection-Engineering/README.md": {
+    "mtime": 1780405520.4073794,
+    "hash": "cf05c3844e540f90b4a96ad7d411291b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Digital-Forensics/Labs.md": {
+    "mtime": 1780405520.4062831,
+    "hash": "d655f886c801a540240661a83cdd1b93"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Digital-Forensics/Tools.md": {
+    "mtime": 1780405520.4060683,
+    "hash": "e7f9d6a00454784638d1527052fb8114"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Digital-Forensics/Practice.md": {
+    "mtime": 1780405520.406383,
+    "hash": "6e9e54ef0ce2341dbf0b7b0c793f1eda"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Digital-Forensics/Methodology.md": {
+    "mtime": 1780405520.405874,
+    "hash": "6009fff2148e3a280d3ef78b59587d61"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Digital-Forensics/Cheatsheet.md": {
+    "mtime": 1780405520.4059715,
+    "hash": "f4b82ed362633b5bf58cb0e6b6961829"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Digital-Forensics/References.md": {
+    "mtime": 1780405520.4061728,
+    "hash": "3e73d9a8a76fb7466dfac59009f8a6ed"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Digital-Forensics/README.md": {
+    "mtime": 1780405520.4057608,
+    "hash": "4c284e50062568db500d01d9d145b826"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Labs.md": {
+    "mtime": 1780405520.3795512,
+    "hash": "299910452e984c6f9b6c585f170ff88f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Tools.md": {
+    "mtime": 1780405520.379351,
+    "hash": "e6aeb219c39cde04b47101c5930e44bf"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Practice.md": {
+    "mtime": 1780405520.3796394,
+    "hash": "d55782e5d45f97fd2cb7ddec08a76a50"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Methodology.md": {
+    "mtime": 1780405520.3791504,
+    "hash": "5bc49e9ed43712f9ebfd178dcecff04f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Cheatsheet.md": {
+    "mtime": 1780405520.379243,
+    "hash": "d7dae86626ef5e712cdc17a8eb035e9a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/References.md": {
+    "mtime": 1780405520.3794503,
+    "hash": "d1a6b06875f529635fd2d1dccf117e37"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/README.md": {
+    "mtime": 1780405520.3786936,
+    "hash": "fd14e2eb47a3410bb7f52699dc77862d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSRF/Bypasses.md": {
+    "mtime": 1780405520.3819594,
+    "hash": "bc9dc6cc652ce96e1535bc50fab89d5c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSRF/Labs.md": {
+    "mtime": 1780405520.3822095,
+    "hash": "bd08af331945c6f5e874cbcca0c7f273"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSRF/Writeups.md": {
+    "mtime": 1780405520.3822908,
+    "hash": "612f81333f1c6f4b875a1fce266d14f3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSRF/Methodology.md": {
+    "mtime": 1780405520.3817856,
+    "hash": "245bf8a4aecc2d4f3cffedc757df6276"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSRF/Prevention.md": {
+    "mtime": 1780405520.3821266,
+    "hash": "92a9e3304a6af50be0bf2510eb429d56"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSRF/Detection.md": {
+    "mtime": 1780405520.382045,
+    "hash": "0d07f26c3798fc2e347fb2f5c5f550b6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSRF/Payloads.md": {
+    "mtime": 1780405520.3818743,
+    "hash": "50a86f51f20192dff65e3991cf0fb42f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/WebSockets/Bypasses.md": {
+    "mtime": 1780405520.3869805,
+    "hash": "51bb2801415e15fccb532f52b3f75a35"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/WebSockets/Labs.md": {
+    "mtime": 1780405520.3872309,
+    "hash": "51b96ec6650d8afab13b5733051d12f0"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/WebSockets/Writeups.md": {
+    "mtime": 1780405520.3873127,
+    "hash": "c533813973340f9d78378206b9dfc5ef"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/WebSockets/Methodology.md": {
+    "mtime": 1780405520.3868153,
+    "hash": "9e535717a6d5ea82a8995aed06044785"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/WebSockets/Prevention.md": {
+    "mtime": 1780405520.3871484,
+    "hash": "400f06e9366e08089aa65f224fe11981"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/WebSockets/Detection.md": {
+    "mtime": 1780405520.387066,
+    "hash": "e2a8003bf6abe0d019b770c425ef8bbe"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/WebSockets/Payloads.md": {
+    "mtime": 1780405520.3868988,
+    "hash": "fc5938731e7d51f9920c2d5d06abd672"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SQLi/Bypasses.md": {
+    "mtime": 1780405520.3806765,
+    "hash": "6598386c3005fcd66edd0ec8c6e9063d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SQLi/Labs.md": {
+    "mtime": 1780405520.3809464,
+    "hash": "914b8c30895d54f6dc8c747b8588c825"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SQLi/Writeups.md": {
+    "mtime": 1780405520.3810287,
+    "hash": "a73c1c1ef779f80b2089ce4cfe1caf69"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SQLi/Methodology.md": {
+    "mtime": 1780405520.3804865,
+    "hash": "4f86642b54e3b0c50e373f755a5bd5bd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SQLi/Prevention.md": {
+    "mtime": 1780405520.3808632,
+    "hash": "62a5790086e5a3a9035fe4517c7f7fee"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SQLi/Detection.md": {
+    "mtime": 1780405520.3807638,
+    "hash": "2511b8cc6b8530c4c8b6253ac70a7cce"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SQLi/Payloads.md": {
+    "mtime": 1780405520.3805764,
+    "hash": "b19bd8f8e23a88d84cd38ce82f3fb6d4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/GraphQL/Bypasses.md": {
+    "mtime": 1780405520.3863487,
+    "hash": "3750ea363f7e16cb9526ff109a70826a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/GraphQL/Labs.md": {
+    "mtime": 1780405520.3866024,
+    "hash": "67543f83a2b6bd501d1793468c6be7f6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/GraphQL/Writeups.md": {
+    "mtime": 1780405520.3866844,
+    "hash": "03e4139d5f3a891b5036f8a5d46c4bd5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/GraphQL/Methodology.md": {
+    "mtime": 1780405520.386184,
+    "hash": "ce73efcad34c09dbf8cab42746a3bbbd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/GraphQL/Prevention.md": {
+    "mtime": 1780405520.3865175,
+    "hash": "8dc771e3480204355a018d6094bc1b53"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/GraphQL/Detection.md": {
+    "mtime": 1780405520.3864336,
+    "hash": "459abfff063059f41135ae3f5f9fd40a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/GraphQL/Payloads.md": {
+    "mtime": 1780405520.3862672,
+    "hash": "9104674ffcd911b1b877297eb9925d9f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authentication/Bypasses.md": {
+    "mtime": 1780405520.3911111,
+    "hash": "ca4b8877b89a6a6586ab00671f379aa3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authentication/Labs.md": {
+    "mtime": 1780405520.3913543,
+    "hash": "6b422151ad8002dd847001ea346e3448"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authentication/Writeups.md": {
+    "mtime": 1780405520.3914328,
+    "hash": "b0ec19d422e15b5f01baa1016b95fafe"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authentication/Methodology.md": {
+    "mtime": 1780405520.390929,
+    "hash": "6cbd2daa862e7e6fad495af76523ab1c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authentication/Prevention.md": {
+    "mtime": 1780405520.391274,
+    "hash": "7e2b24e559644bc496550034a7941213"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authentication/Detection.md": {
+    "mtime": 1780405520.391194,
+    "hash": "b9b48518d913499699c536fc12678781"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authentication/Payloads.md": {
+    "mtime": 1780405520.3910317,
+    "hash": "adbbf5eddff1addb77894b9da8411260"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XXE/Bypasses.md": {
+    "mtime": 1780405520.3831987,
+    "hash": "35be3dd1842ee66d2564a2a1d134d0de"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XXE/Labs.md": {
+    "mtime": 1780405520.383451,
+    "hash": "f529941132232d9090656025425f927e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XXE/Writeups.md": {
+    "mtime": 1780405520.3835356,
+    "hash": "f94825b15a1fd64c58a52fa27c603c70"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XXE/Methodology.md": {
+    "mtime": 1780405520.3830347,
+    "hash": "54c40ce976a4bd360336a862e1f6372b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XXE/Prevention.md": {
+    "mtime": 1780405520.3833663,
+    "hash": "0f8b11fc8b94e4df49d8f806c44632e6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XXE/Detection.md": {
+    "mtime": 1780405520.3832839,
+    "hash": "8f7b0962c9e014fa351d1ef6065b0811"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XXE/Payloads.md": {
+    "mtime": 1780405520.3831172,
+    "hash": "ba12734fcff2cd428f2c75ff7b00ee99"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Business-Logic/Bypasses.md": {
+    "mtime": 1780405520.3923557,
+    "hash": "93295fbfb7b98001bf275fdf272e734f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Business-Logic/Labs.md": {
+    "mtime": 1780405520.3926146,
+    "hash": "9db042ee449e0f3999d179e015765bd9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Business-Logic/Writeups.md": {
+    "mtime": 1780405520.3926961,
+    "hash": "bbc07325160e77c7c6e7aa3ce92d69af"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Business-Logic/Methodology.md": {
+    "mtime": 1780405520.392196,
+    "hash": "ad53066a727731af4bd01ba37af8c3cd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Business-Logic/Prevention.md": {
+    "mtime": 1780405520.392528,
+    "hash": "12eee2063635dc690c7c377fb2b45998"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Business-Logic/Detection.md": {
+    "mtime": 1780405520.3924458,
+    "hash": "86b5422b811a72b05af2dc4d29289b8e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Business-Logic/Payloads.md": {
+    "mtime": 1780405520.3922756,
+    "hash": "8765ae279c848c525484f41a8f6ad793"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Race-Conditions/Bypasses.md": {
+    "mtime": 1780405520.3844776,
+    "hash": "3f88c2858b72f8a329c31242fd0af1e6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Race-Conditions/Labs.md": {
+    "mtime": 1780405520.3847272,
+    "hash": "3be6303e397bb9945106500fc7d2f759"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Race-Conditions/Writeups.md": {
+    "mtime": 1780405520.3848095,
+    "hash": "27cdf9417db749f6c026afcc350e24b6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Race-Conditions/Methodology.md": {
+    "mtime": 1780405520.384312,
+    "hash": "c5f434b59a930463f804a84d1293e77b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Race-Conditions/Prevention.md": {
+    "mtime": 1780405520.384645,
+    "hash": "e23f417d18d52aa9079e8d717fa7ec92"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Race-Conditions/Detection.md": {
+    "mtime": 1780405520.3845627,
+    "hash": "91aa137dc630b9be03f1b6a5d1733c40"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Race-Conditions/Payloads.md": {
+    "mtime": 1780405520.3843954,
+    "hash": "887886f4b70843faf26f06539f2c122b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSP/Bypasses.md": {
+    "mtime": 1780405520.3876035,
+    "hash": "2178224cb424021a744741611928a1cb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSP/Labs.md": {
+    "mtime": 1780405520.3878605,
+    "hash": "52dd9db79843407e41e4257ab62f86e4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSP/Writeups.md": {
+    "mtime": 1780405520.3879461,
+    "hash": "84f30669ad40f3637a397ae9d4bc1735"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSP/Methodology.md": {
+    "mtime": 1780405520.387438,
+    "hash": "10fc548e71d3f67685cfc7cab35f799b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSP/Prevention.md": {
+    "mtime": 1780405520.3877735,
+    "hash": "0629d404460dc1a069814cc1e6a791c1"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSP/Detection.md": {
+    "mtime": 1780405520.387687,
+    "hash": "6e98a413ef00b93a1a915ea0bdc55c13"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSP/Payloads.md": {
+    "mtime": 1780405520.3875215,
+    "hash": "3b4ac433f7cec190cc955072786772ff"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSTI/Bypasses.md": {
+    "mtime": 1780405520.3813252,
+    "hash": "72a0d0d7091d4ca1afe6376be894b9a8"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSTI/Labs.md": {
+    "mtime": 1780405520.381572,
+    "hash": "d8f0f855b2d39fd868ba52cc354baebb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSTI/Writeups.md": {
+    "mtime": 1780405520.3816552,
+    "hash": "dc7fa578ce1c94e49235d9a8fa07f007"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSTI/Methodology.md": {
+    "mtime": 1780405520.3811579,
+    "hash": "82cea527f79898142b3eccd5ed11e964"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSTI/Prevention.md": {
+    "mtime": 1780405520.3814888,
+    "hash": "767a0d1502c5eb88f3d4d4a9e8469aa5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSTI/Detection.md": {
+    "mtime": 1780405520.3814075,
+    "hash": "2e1fc221023c2678e3b324a43fc8b49c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/SSTI/Payloads.md": {
+    "mtime": 1780405520.381242,
+    "hash": "b6680147a47557f307b571c36af95131"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/JWT/Bypasses.md": {
+    "mtime": 1780405520.3857229,
+    "hash": "104995935caddf2f96d7c94c4cb61eeb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/JWT/Labs.md": {
+    "mtime": 1780405520.3859723,
+    "hash": "e5a347a75aea1d6afb522e5fd9f646da"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/JWT/Writeups.md": {
+    "mtime": 1780405520.3860548,
+    "hash": "e2d0abc82924cb1c33e7c81bbb56b0e5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/JWT/Methodology.md": {
+    "mtime": 1780405520.3855586,
+    "hash": "d929df94e312ea9aacd81428e91e8314"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/JWT/Prevention.md": {
+    "mtime": 1780405520.3858902,
+    "hash": "0510669144e2fcbd84e2e78450d0cd4a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/JWT/Detection.md": {
+    "mtime": 1780405520.3858078,
+    "hash": "367c7a592635bd92e65ee95a264ca0c2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/JWT/Payloads.md": {
+    "mtime": 1780405520.385641,
+    "hash": "a5de174018aa066011672ae46bd5e860"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XSS/Bypasses.md": {
+    "mtime": 1780405520.3799984,
+    "hash": "9a007840413de958740f5674c6b9caab"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XSS/Labs.md": {
+    "mtime": 1780405520.3802695,
+    "hash": "f22242920c458e3b3d0ef747a7afc139"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XSS/Writeups.md": {
+    "mtime": 1780405520.3803623,
+    "hash": "d36b39c527dd9dcf1213f1143e03c8ef"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XSS/Methodology.md": {
+    "mtime": 1780405520.3798037,
+    "hash": "7793a2d1f9ddbf7d0ff100d04d941641"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XSS/Prevention.md": {
+    "mtime": 1780405520.3801868,
+    "hash": "57669af425baa997ec383a1da25c295e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XSS/Detection.md": {
+    "mtime": 1780405520.3800883,
+    "hash": "3a2fbcf463762394ad5e9a035dfc4298"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/XSS/Payloads.md": {
+    "mtime": 1780405520.3798957,
+    "hash": "ccc731d81bdc9d4ae38778dd1d255d9a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CORS/Bypasses.md": {
+    "mtime": 1780405520.388268,
+    "hash": "a8c754fdac96ced5fd1b6d7552715a18"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CORS/Labs.md": {
+    "mtime": 1780405520.3885326,
+    "hash": "1a708e5fd8e0c870dc84c310265b643c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CORS/Writeups.md": {
+    "mtime": 1780405520.3886204,
+    "hash": "2997685612306458f04fcb0cf9909dda"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CORS/Methodology.md": {
+    "mtime": 1780405520.388097,
+    "hash": "85da1ff41c86522e72c3b1b1a0ba6191"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CORS/Prevention.md": {
+    "mtime": 1780405520.3884447,
+    "hash": "3160213efa7c81c59c8267788d56dbaa"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CORS/Detection.md": {
+    "mtime": 1780405520.3883572,
+    "hash": "6419f46cb3ab0f261e74d293cee3667a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CORS/Payloads.md": {
+    "mtime": 1780405520.3881822,
+    "hash": "8b259aa13d1f0503811465d1582611ea"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/OAuth/Bypasses.md": {
+    "mtime": 1780405520.385104,
+    "hash": "c79ef97515940e747aa9fae3474c447b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/OAuth/Labs.md": {
+    "mtime": 1780405520.385349,
+    "hash": "f1380de1e53006d4e6e7b72dd83ca7f2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/OAuth/Writeups.md": {
+    "mtime": 1780405520.3854318,
+    "hash": "87f6ebdcfbbdbdcb70d0c307845af200"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/OAuth/Methodology.md": {
+    "mtime": 1780405520.3849363,
+    "hash": "a877d0880a245abe23f02f4cf892b0cd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/OAuth/Prevention.md": {
+    "mtime": 1780405520.3852677,
+    "hash": "636e751908b450e045ea4d4fb6663c73"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/OAuth/Detection.md": {
+    "mtime": 1780405520.3851855,
+    "hash": "87fd7f024f7cb469b071d8204875b589"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/OAuth/Payloads.md": {
+    "mtime": 1780405520.385022,
+    "hash": "54daffbf9b635b326193f4a696a3c455"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/IDOR/Bypasses.md": {
+    "mtime": 1780405520.3838258,
+    "hash": "743295ffae688a90eef46a80febba189"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/IDOR/Labs.md": {
+    "mtime": 1780405520.3840961,
+    "hash": "789ba107ee6d6926dc252f4f57bd9ce4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/IDOR/Writeups.md": {
+    "mtime": 1780405520.3841813,
+    "hash": "18b6d34c1d4bcb76144956e017c656fb"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/IDOR/Methodology.md": {
+    "mtime": 1780405520.383662,
+    "hash": "1077cf0e2408f7aa90c64df27e38d92f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/IDOR/Prevention.md": {
+    "mtime": 1780405520.3840127,
+    "hash": "0b53f319b7ea9d5f9749dd1b68a8ddd8"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/IDOR/Detection.md": {
+    "mtime": 1780405520.3839083,
+    "hash": "54efedeab4d4147571412a6b2e13b12f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/IDOR/Payloads.md": {
+    "mtime": 1780405520.3837452,
+    "hash": "47433d7576f2b9a634197a8b0ba470db"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authorization/Bypasses.md": {
+    "mtime": 1780405520.3917258,
+    "hash": "877fb1f097ff8db0e149957df04625f7"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authorization/Labs.md": {
+    "mtime": 1780405520.391977,
+    "hash": "614357fb752ed56342e522fb93e94735"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authorization/Writeups.md": {
+    "mtime": 1780405520.392059,
+    "hash": "ba16e38648379e11b1f94ead84c046ee"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authorization/Methodology.md": {
+    "mtime": 1780405520.39156,
+    "hash": "5089da24fea761c40ec929db5ba9a6ab"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authorization/Prevention.md": {
+    "mtime": 1780405520.3918846,
+    "hash": "b9c42193bec90d355338153908509f82"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authorization/Detection.md": {
+    "mtime": 1780405520.3918056,
+    "hash": "6d313018dfac0763c5da9833f2ad20cd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Authorization/Payloads.md": {
+    "mtime": 1780405520.3916466,
+    "hash": "b405cea00a292f692b5788853d95c28a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSRF/Bypasses.md": {
+    "mtime": 1780405520.3825822,
+    "hash": "58ec63e61f7c4bcb40ee5427ba534188"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSRF/Labs.md": {
+    "mtime": 1780405520.3828263,
+    "hash": "ff208b005b91f9b8a373fb9bfe0effb3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSRF/Writeups.md": {
+    "mtime": 1780405520.3829076,
+    "hash": "e621af997a1af1de35277b1fc6237ba3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSRF/Methodology.md": {
+    "mtime": 1780405520.3824184,
+    "hash": "7f2b6ec32ff00306d7ec982f7b91e7b9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSRF/Prevention.md": {
+    "mtime": 1780405520.3827446,
+    "hash": "41fbcf23662b021ca6b16c1c8f3307e0"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSRF/Detection.md": {
+    "mtime": 1780405520.3826628,
+    "hash": "e40591cae1b90efbb93bafb812303ce5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/CSRF/Payloads.md": {
+    "mtime": 1780405520.3825004,
+    "hash": "a6e9162246e644b9acc3302013035571"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/File-Upload/Bypasses.md": {
+    "mtime": 1780405520.390411,
+    "hash": "0c866a06b9724ce7356f77570d9e54c7"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/File-Upload/Labs.md": {
+    "mtime": 1780405520.3906949,
+    "hash": "bf544b86b3f33ce8b4784b3ca677aab1"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/File-Upload/Writeups.md": {
+    "mtime": 1780405520.3907795,
+    "hash": "2bfad8aa5590b16563eb8a6c1c293980"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/File-Upload/Methodology.md": {
+    "mtime": 1780405520.390227,
+    "hash": "94da51365398948b45bbec15a0c0f87e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/File-Upload/Prevention.md": {
+    "mtime": 1780405520.390594,
+    "hash": "802cb080f107c70691a694308aa76d18"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/File-Upload/Detection.md": {
+    "mtime": 1780405520.3905008,
+    "hash": "9e236caa27c470b03e488d674fcd3f89"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/File-Upload/Payloads.md": {
+    "mtime": 1780405520.3903203,
+    "hash": "3534320b1511cef40cc2ae8b772d3016"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Deserialization/Bypasses.md": {
+    "mtime": 1780405520.389689,
+    "hash": "d2a1ec0ddfc845cd316a58c105ae3933"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Deserialization/Labs.md": {
+    "mtime": 1780405520.3899896,
+    "hash": "3a28f094afcd459c9a23463aad5e05e5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Deserialization/Writeups.md": {
+    "mtime": 1780405520.3900795,
+    "hash": "d2d8e4e3e4b83526cb6a49ffdd047d0d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Deserialization/Methodology.md": {
+    "mtime": 1780405520.3894918,
+    "hash": "0449c306548d3817b8a679ed95bf6fa2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Deserialization/Prevention.md": {
+    "mtime": 1780405520.389899,
+    "hash": "04cd1d6327dbfa169178b3026b9a21b4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Deserialization/Detection.md": {
+    "mtime": 1780405520.389812,
+    "hash": "42c633abcad96258a1523fd4c0d961aa"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Deserialization/Payloads.md": {
+    "mtime": 1780405520.3895833,
+    "hash": "5b84caa18bcc0fa170b741aee28a2bcc"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Request-Smuggling/Bypasses.md": {
+    "mtime": 1780405520.3889544,
+    "hash": "5965b7316143a24422751c76e1ce5611"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Request-Smuggling/Labs.md": {
+    "mtime": 1780405520.3892543,
+    "hash": "44c43b8706381831262bca9d59044581"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Request-Smuggling/Writeups.md": {
+    "mtime": 1780405520.3893487,
+    "hash": "4f0314189b25c3e5675e096460809c25"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Request-Smuggling/Methodology.md": {
+    "mtime": 1780405520.3887691,
+    "hash": "73c3fe454118028b76d47a55a01ed181"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Request-Smuggling/Prevention.md": {
+    "mtime": 1780405520.3891606,
+    "hash": "219975ef2157801ece09a4883b5bac7b"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Request-Smuggling/Detection.md": {
+    "mtime": 1780405520.3890426,
+    "hash": "f1e929caec01cceb43340f4b87351a36"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Web-Security/Request-Smuggling/Payloads.md": {
+    "mtime": 1780405520.3888602,
+    "hash": "3303a1cc72f252d40be1a1d8f74f0280"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Labs.md": {
+    "mtime": 1780405520.3950899,
+    "hash": "34809ba1edf8d2cbff85353e9ac7f523"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Tools.md": {
+    "mtime": 1780405520.3948624,
+    "hash": "e59aad341d7427aeb480b76ab8e44346"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Practice.md": {
+    "mtime": 1780405520.3952317,
+    "hash": "33ffd68d0e0da0e58bb41befdddbf72d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Methodology.md": {
+    "mtime": 1780405520.3946376,
+    "hash": "1953af2002fadd0884bb4b29e785a563"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Cheatsheet.md": {
+    "mtime": 1780405520.3947473,
+    "hash": "3acacba0a05db874fcf40e03b0e422f5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/References.md": {
+    "mtime": 1780405520.3949952,
+    "hash": "0b8b4dbad3e0ea29f91ca902f3a578f9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/README.md": {
+    "mtime": 1780405520.3945293,
+    "hash": "4ac73b4c8d820faae256cad5ac965d08"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/AWS/README.md": {
+    "mtime": 1780405520.39542,
+    "hash": "54ce7ff5d4fd338d9c3b4fde3f259bf9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Docker/README.md": {
+    "mtime": 1780405520.3960347,
+    "hash": "8b3c6defbef01f952c22930c00d89d05"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Azure/README.md": {
+    "mtime": 1780405520.3955748,
+    "hash": "19f03d4e2ce10049af80094f57a4e1d6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Serverless/README.md": {
+    "mtime": 1780405520.3964818,
+    "hash": "c0176dab72b00a9e31f44b248f3b1ab9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/IAM/README.md": {
+    "mtime": 1780405520.3966262,
+    "hash": "a7e6245615f9a75bc87452e7b3d129a5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/CI-CD/README.md": {
+    "mtime": 1780405520.3963327,
+    "hash": "8cb2cc3bc2910bd4dda116b4b91043c3"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/GCP/README.md": {
+    "mtime": 1780405520.3957186,
+    "hash": "800355f664f8a2d6bb25afb292ade4ac"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Kubernetes/README.md": {
+    "mtime": 1780405520.395866,
+    "hash": "2924d7ddcc20740adccef7e3b3c1e760"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Container-Escapes/README.md": {
+    "mtime": 1780405520.3967562,
+    "hash": "4f4b0d15f8f05fbdfb22900351322e21"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Cloud-Security/Terraform/README.md": {
+    "mtime": 1780405520.3961806,
+    "hash": "2e71d04442509f8da159747b02df249d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Malware-Analysis/Labs.md": {
+    "mtime": 1780405520.4048173,
+    "hash": "d567e84683b64f82c6ae6ddc39ef5da2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Malware-Analysis/Tools.md": {
+    "mtime": 1780405520.4046502,
+    "hash": "ffeae45f27c2486a07c1cc3c1d787ec6"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Malware-Analysis/Practice.md": {
+    "mtime": 1780405520.4049034,
+    "hash": "5c4b3fc08ec5a38438f577dfa6cb3247"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Malware-Analysis/Methodology.md": {
+    "mtime": 1780405520.4044735,
+    "hash": "18d62d58ba87189b503b1ac85f4b1253"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Malware-Analysis/Cheatsheet.md": {
+    "mtime": 1780405520.4045672,
+    "hash": "e4b24fbf36e0a3b312fd15d69388f935"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Malware-Analysis/References.md": {
+    "mtime": 1780405520.4047327,
+    "hash": "a1e2e606ada67c4032d79bedbd94f657"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Malware-Analysis/README.md": {
+    "mtime": 1780405520.4043877,
+    "hash": "9c020abfecf6cdab96a346e2bbeaed7a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Labs.md": {
+    "mtime": 1780813410.0229774,
+    "hash": "0c453a90994271b303280b7457e47fb5"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Tools.md": {
+    "mtime": 1780813404.8329809,
+    "hash": "bdc5586f8785226718a248d6169aa29a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Practice.md": {
+    "mtime": 1780813411.5742776,
+    "hash": "6b6a897131ce92fccd92f454e98e980e"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Methodology.md": {
+    "mtime": 1780813399.5149746,
+    "hash": "1a5878f7ad21663df506cd79840faf77"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Cheatsheet.md": {
+    "mtime": 1780813402.6022449,
+    "hash": "b368de74ee2879f87ac7a03b607fe9d4"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/References.md": {
+    "mtime": 1780813406.9768891,
+    "hash": "74ed6d971a5e3117557a22780f680522"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/README.md": {
+    "mtime": 1780813395.587097,
+    "hash": "a15b93c7e2f855f133c78a837aa3cf48"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Protocol-Attacks/README.md": {
+    "mtime": 1780813415.5638711,
+    "hash": "92d5f29269343235e8fd9c938f9bd4dc"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Wireless/README.md": {
+    "mtime": 1780813413.4527535,
+    "hash": "1b9fb0380c947470449ba72c4d97efb2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/DNS-Security/README.md": {
+    "mtime": 1780813419.8887925,
+    "hash": "0c0ac2e176ebf929901d760210c7eacd"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/TLS-Inspection/README.md": {
+    "mtime": 1780813422.243916,
+    "hash": "2e62e3ce4daa053c23d403c149588bb0"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Network-Security/Segmentation/README.md": {
+    "mtime": 1780813417.8155599,
+    "hash": "8378017aeda9dfe6a2ee1291e7784580"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Labs.md": {
+    "mtime": 1780813365.7560027,
+    "hash": "cfd96f2335d640e82836149fe432851c"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Tools.md": {
+    "mtime": 1780813359.438302,
+    "hash": "98d67681422c2efff5c98bb52d50504f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Practice.md": {
+    "mtime": 1780813368.7979553,
+    "hash": "3d75bc7b7c462aa0c9f07fee34242886"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Methodology.md": {
+    "mtime": 1780813351.724073,
+    "hash": "dc2745becf4455b636bc2330d764277f"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Cheatsheet.md": {
+    "mtime": 1780813355.4916391,
+    "hash": "9d64c68aab054cbb45b01002b7ec92c2"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/References.md": {
+    "mtime": 1780813362.104993,
+    "hash": "7e42f1ec1605a9df98a5dec681a07093"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/README.md": {
+    "mtime": 1780813346.3279266,
+    "hash": "5702a1247834793f5dfe772c5e69b1df"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Runtime-Hooking/README.md": {
+    "mtime": 1780813387.173009,
+    "hash": "0f6d635e448d3d06deafcc343bbddc0a"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Data-Storage/README.md": {
+    "mtime": 1780813389.4285223,
+    "hash": "10bcab39b7aa39b4a413b159814caf0d"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/iOS/README.md": {
+    "mtime": 1780813378.6577258,
+    "hash": "169933d31895d6078df1b4c0420dcb18"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/Android/README.md": {
+    "mtime": 1780813376.6965497,
+    "hash": "6b8d8a83e37b229a08a7d8d4fb5036ea"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/SSL-Pinning/README.md": {
+    "mtime": 1780813384.53444,
+    "hash": "de41a86ba177d7a2da2d4fc109d800e9"
+  },
+  "/home/zerodayforge/Cursor/EverythinIsAvailable/Mobile-Security/MASTG/README.md": {
+    "mtime": 1780813381.9189608,
+    "hash": "99d44ebaa054e77f726397bf868646b4"
+  }
+}

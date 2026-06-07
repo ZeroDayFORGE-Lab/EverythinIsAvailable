@@ -1,0 +1,63 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "config.js",
+      "file_type": "code",
+      "source_file": "config.js",
+      "source_location": "L1",
+      "id": "config_js",
+      "community": 0,
+      "norm_label": "config.js"
+    },
+    {
+      "label": "script.js",
+      "file_type": "code",
+      "source_file": "script.js",
+      "source_location": "L1",
+      "id": "script_js",
+      "community": 5,
+      "norm_label": "script.js"
+    },
+    {
+      "label": "apps.js",
+      "file_type": "code",
+      "source_file": "pages/apps.js",
+      "source_location": "L1",
+      "id": "pages_apps_js",
+      "community": 2,
+      "norm_label": "apps.js"
+    },
+    {
+      "label": "login.js",
+      "file_type": "code",
+      "source_file": "pages/login.js",
+      "source_location": "L1",
+      "id": "pages_login_js",
+      "community": 4,
+      "norm_label": "login.js"
+    },
+    {
+      "label": "home.js",
+      "file_type": "code",
+      "source_file": "pages/home.js",
+      "source_location": "L1",
+      "id": "pages_home_js",
+      "community": 3,
+      "norm_label": "home.js"
+    },
+    {
+      "label": "admin.js",
+      "file_type": "code",
+      "source_file": "pages/admin.js",
+      "source_location": "L1",
+      "id": "pages_admin_js",
+      "community": 1,
+      "norm_label": "admin.js"
+    }
+  ],
+  "links": [],
+  "hyperedges": []
+}

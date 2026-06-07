@@ -15,6 +15,15 @@ nav:
       - References: AI-Security/References.md
       - Labs: AI-Security/Labs.md
       - Practice: AI-Security/Practice.md
+      - Prompt Injection:
+          - Overview: AI-Security/Prompt-Injection/README.md
+          - Methodology: AI-Security/Prompt-Injection/Methodology.md
+          - Payloads: AI-Security/Prompt-Injection/Payloads.md
+          - Bypasses: AI-Security/Prompt-Injection/Bypasses.md
+          - Detection: AI-Security/Prompt-Injection/Detection.md
+          - Prevention: AI-Security/Prompt-Injection/Prevention.md
+          - Labs: AI-Security/Prompt-Injection/Labs.md
+          - References: AI-Security/Prompt-Injection/References.md
   - Web Security:
       - Overview: Web-Security/README.md
       - Methodology: Web-Security/Methodology.md
@@ -119,6 +128,38 @@ nav:
       - References: Incident-Response/References.md
       - Labs: Incident-Response/Labs.md
       - Practice: Incident-Response/Practice.md
+  - Mobile Security:
+      - Overview: Mobile-Security/README.md
+      - Methodology: Mobile-Security/Methodology.md
+      - Cheatsheet: Mobile-Security/Cheatsheet.md
+      - Tools: Mobile-Security/Tools.md
+      - References: Mobile-Security/References.md
+      - Labs: Mobile-Security/Labs.md
+      - Practice: Mobile-Security/Practice.md
+  - Network Security:
+      - Overview: Network-Security/README.md
+      - Methodology: Network-Security/Methodology.md
+      - Cheatsheet: Network-Security/Cheatsheet.md
+      - Tools: Network-Security/Tools.md
+      - References: Network-Security/References.md
+      - Labs: Network-Security/Labs.md
+      - Practice: Network-Security/Practice.md
+  - DevSecOps:
+      - Overview: DevSecOps/README.md
+      - Methodology: DevSecOps/Methodology.md
+      - Cheatsheet: DevSecOps/Cheatsheet.md
+      - Tools: DevSecOps/Tools.md
+      - References: DevSecOps/References.md
+      - Labs: DevSecOps/Labs.md
+      - Practice: DevSecOps/Practice.md
+  - Exploit Development:
+      - Overview: Exploit-Development/README.md
+      - Methodology: Exploit-Development/Methodology.md
+      - Cheatsheet: Exploit-Development/Cheatsheet.md
+      - Tools: Exploit-Development/Tools.md
+      - References: Exploit-Development/References.md
+      - Labs: Exploit-Development/Labs.md
+      - Practice: Exploit-Development/Practice.md
 
 plugins:
   - search
