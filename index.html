@@ -590,7 +590,31 @@
 
       if(page==="tools"){
 
-        loadTools();
+        app.innerHTML = `
+          <section style="grid-column:1/-1; margin-bottom:20px;">
+            <h2 style="margin-bottom:20px;">Security Tools & Resources</h2>
+            
+            <div style="display:flex; gap:15px; flex-wrap:wrap; margin-bottom:30px;">
+              <input 
+                type="text" 
+                id="search" 
+                placeholder="Search tools by name or feature..." 
+                style="flex:1; min-width:250px; padding:14px 18px; border:1px solid var(--border); border-radius:var(--radius); background:var(--surface-soft); color:var(--text);"
+              >
+              <select id="category" style="padding:14px 18px; border:1px solid var(--border); border-radius:var(--radius); background:var(--surface-soft); color:var(--text); min-width:180px;">
+                <option value="all">All Categories</option>
+                <option value="Web">Web Security</option>
+                <option value="Network">Network & Protocols</option>
+                <option value="Malware">Malware Analysis</option>
+                <option value="Cloud">Cloud Security</option>
+                <option value="Active-Directory">Active Directory</option>
+                <option value="AI">AI/LLM Security</option>
+              </select>
+            </div>
+          </section>
+        `;
+
+        loadToolsPage();
       }
 
       // WRITEUPS
@@ -600,24 +624,45 @@
         app.innerHTML = `
 
           <div class="card">
+            <div class="badge">Web Security</div>
+            <h2>Stored XSS Analysis</h2>
+            <p>Deep analysis of stored XSS exploitation, payload mutation, and DOM-based injection vectors.</p>
+            <button type="button" class="button-primary">Read More</button>
+          </div>
 
-            <div class="badge">
-              Writeup
-            </div>
+          <div class="card">
+            <div class="badge">API Security</div>
+            <h2>BOLA/IDOR Exploitation</h2>
+            <p>Broken Object Level Authorization: techniques, detection, and real-world exploitation chains.</p>
+            <button type="button" class="button-primary">Read More</button>
+          </div>
 
-            <h2>
-              Stored XSS Analysis
-            </h2>
+          <div class="card">
+            <div class="badge">Cloud Security</div>
+            <h2>AWS S3 Misconfiguration</h2>
+            <p>Bucket enumeration, permission escalation, and data exfiltration from public/misconfigured buckets.</p>
+            <button type="button" class="button-primary">Read More</button>
+          </div>
 
-            <p>
-              Deep analysis of
-              XSS exploitation.
-            </p>
+          <div class="card">
+            <div class="badge">Malware Analysis</div>
+            <h2>Ransomware Tactics & TTPs</h2>
+            <p>Reverse engineering encryption routines, C2 infrastructure mapping, and decryption feasibility analysis.</p>
+            <button type="button" class="button-primary">Read More</button>
+          </div>
 
-            <button type="button" class="button-primary">
-              Read More
-            </button>
+          <div class="card">
+            <div class="badge">Active Directory</div>
+            <h2>Kerberoasting Attack Chain</h2>
+            <p>SPN enumeration, TGS extraction, offline cracking, and domain persistence via Golden Tickets.</p>
+            <button type="button" class="button-primary">Read More</button>
+          </div>
 
+          <div class="card">
+            <div class="badge">AI Security</div>
+            <h2>Prompt Injection & LLM Abuse</h2>
+            <p>Direct/indirect prompt injection, jailbreak techniques, system prompt extraction, and ASI risks.</p>
+            <button type="button" class="button-primary">Read More</button>
           </div>
 
         `;
@@ -632,28 +677,57 @@
           <section class="grid-card-section">
 
             <div class="feature-card">
-              <h3>Web Application Security</h3>
-              <p>Hands-on labs for SQLi, XSS, SSRF, IDOR, JWT flaws, and authentication bypass.</p>
+              <h3>🌐 Web Application Security</h3>
+              <p><strong>Modules:</strong> SQLi | XSS | SSRF | IDOR | JWT | Auth Bypass | CSRF | XXE | Race Conditions</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ 45+ interactive challenges</p>
             </div>
 
             <div class="feature-card">
-              <h3>API Security</h3>
-              <p>Practice broken auth, BOLA, JWT manipulation, rate limit bypass, and GraphQL security.</p>
+              <h3>🔗 API Security</h3>
+              <p><strong>Modules:</strong> REST/GraphQL | BOLA | Mass Assignment | JWT Attacks | Rate Limiting | OAuth Flow Bypass</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ OWASP API Top 10 coverage</p>
             </div>
 
             <div class="feature-card">
-              <h3>Network Security</h3>
-              <p>Simulate port scanning, packet analysis, firewall misconfigurations, and DNS attack chains.</p>
+              <h3>🔐 Network & Protocols</h3>
+              <p><strong>Modules:</strong> Port Scanning | Packet Analysis | DNS Attacks | ARP Spoofing | MitM | TLS/SSL</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ Wireshark & Scapy labs</p>
             </div>
 
             <div class="feature-card">
-              <h3>Privilege Escalation</h3>
-              <p>Explore Linux SUID, cron abuse, PATH hijacking, kernel exploit paths, and container escapes.</p>
+              <h3>⬆️ Privilege Escalation</h3>
+              <p><strong>Modules:</strong> Linux SUID | Cron Abuse | Kernel Exploits | UAC Bypass | Container Escape</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ Windows & Linux paths</p>
             </div>
 
             <div class="feature-card">
-              <h3>Cloud Security</h3>
-              <p>Learn S3 exposure, IAM escalation, metadata abuse, and cloud storage misconfiguration attacks.</p>
+              <h3>☁️ Cloud Security</h3>
+              <p><strong>Modules:</strong> AWS S3 | IAM Escalation | EC2 Metadata | Azure Entra ID | GCP Bucket Exploits</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ Multi-cloud scenarios</p>
+            </div>
+
+            <div class="feature-card">
+              <h3>🏛️ Active Directory</h3>
+              <p><strong>Modules:</strong> Kerberoasting | DCSync | NTLM Relay | Golden Tickets | BloodHound Paths</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ Domain compromise workflows</p>
+            </div>
+
+            <div class="feature-card">
+              <h3>🤖 AI/LLM Security</h3>
+              <p><strong>Modules:</strong> Prompt Injection | Jailbreaks | Model Poisoning | RAG Attacks | Data Exfil</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ ASI01-ASI10 framework</p>
+            </div>
+
+            <div class="feature-card">
+              <h3>🔬 Malware Analysis</h3>
+              <p><strong>Modules:</strong> Static Analysis | Dynamic Behavior | Reverse Engineering | Ransomware Triage</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ Sandbox & Ghidra labs</p>
+            </div>
+
+            <div class="feature-card">
+              <h3>📱 Mobile Security</h3>
+              <p><strong>Modules:</strong> Android/iOS | Frida Instrumentation | SSL Pinning Bypass | Intent Injection</p>
+              <p style="color:#58a6ff; margin-top:8px; font-size:.9rem;">→ App security testing</p>
             </div>
 
           </section>
